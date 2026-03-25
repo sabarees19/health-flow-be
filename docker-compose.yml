@@ -1,0 +1,10 @@
+services:
+  api:
+    image: health-flow-api
+    build:
+      context: .
+      target: development
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./env/.env
